@@ -115,7 +115,7 @@ o_acc = re.compile('[óòöôøÓÒÖÔ]')
 u_acc = re.compile('[úùüÚÙÜ]')
 n_til = re.compile('[ñÑ]')
 c_ced = re.compile('[çÇ]')
-slashtag = re.compile('\/[^/]*')
+slashtag = re.compile('\/[^/]*')      # Backslash kan/moet vermoedelijk vervallen hier
 
 # Text printed if -h option (help) or a non-existent option has been given:
 usage = """
